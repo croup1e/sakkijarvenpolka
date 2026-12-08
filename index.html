@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Картки: фінська мова</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Фінська мова: перекладіть українською</h1>
+  <button id="card" type="button" aria-live="polite"></button>
+  <nav>
+    <button id="prev" type="button" aria-label="Попереднє слово">←</button>
+    <div id="step"></div>
+    <button id="next" type="button" aria-label="Наступне слово">→</button>
+  </nav>
+  <input id="answer" type="text" placeholder="Введіть переклад" autocomplete="off">
+  <button id="hintButton" type="button">Підказка</button>
+  <div id="hint" aria-live="polite"></div>
+  <p>Натисніть на картку (або Enter), щоб перевірити</p>
+  <h2>Статистика</h2>
+  <div class="stats">
+    <div class="good">Вірно<br><span id="right">0</span></div>
+    <div class="bad">Невірно<br><span id="wrong">0</span></div>
+  </div>
+  <details>
+    <summary>Словник з підказками</summary>
+    <ul id="hints"></ul>
+  </details>
+</main>
+
+<div id="overlay">
+  <div id="modal" role="dialog" aria-modal="true" aria-labelledby="level">
+    <h2 id="level"></h2>
+    <p id="summary"></p>
+    <button id="restart" type="button">Почати знову</button>
+    <button id="close" type="button">Переглянути відповіді</button>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
